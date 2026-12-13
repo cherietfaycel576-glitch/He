@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171717">
+<title>La tranch 23 | Pizza & Street Food</title>
+<style>
+:root{--dark:#171717;--yellow:#f6c744;--cream:#f7f3e9;--red:#a92d22;--muted:#777}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:#202020;font-family:Tahoma,Arial,sans-serif}
+header{background:var(--dark);color:white;padding:22px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:4px solid var(--yellow)}
+.logo{font-size:clamp(25px,5vw,38px);font-weight:900;color:var(--yellow);letter-spacing:.5px}.logo span{color:#fff}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:14px}
+.hero{background:linear-gradient(110deg,rgba(0,0,0,.88),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=85') center/cover;color:white;padding:70px 6%;min-height:330px;display:flex;align-items:center}
+.hero-inner{max-width:650px}.eyebrow{color:var(--yellow);font-weight:bold}.hero h1{font-size:clamp(34px,6vw,58px);margin:12px 0}.hero p{line-height:1.9;color:#eee}.btn{display:inline-block;border:0;border-radius:9px;padding:13px 20px;background:var(--yellow);color:#171717;font-weight:bold;text-decoration:none;cursor:pointer}
+section{padding:38px 5%;max-width:1200px;margin:auto}.section-head{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap;margin-bottom:20px}.section-head h2{margin:0;font-size:28px}.section-head p{margin:6px 0 0;color:var(--muted)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.filter{border:1px solid #ddd;background:white;border-radius:20px;padding:9px 16px;cursor:pointer}.filter.active{background:var(--dark);color:white;border-color:var(--dark)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 5px 20px #0000000c}.card img{width:100%;height:175px;object-fit:cover;display:block}.card-body{padding:16px}.card h3{margin:0 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.7;min-height:42px}.card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px}.price{font-weight:bold;color:var(--red);font-size:14px}.add{background:var(--dark);color:white;border:0;border-radius:8px;padding:10px 12px;cursor:pointer}
+.coming{border:2px dashed #d8cda9;border-radius:15px;padding:28px;text-align:center;background:#fffdf7}.coming strong{display:block;font-size:21px;margin-bottom:8px}.coming p{color:var(--muted);margin:0}
+.cart{background:white;border-radius:15px;padding:20px;box-shadow:0 5px 20px #0000000c}.cart-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #eee}.qty{display:flex;align-items:center;gap:8px}.qty button{border:0;border-radius:6px;padding:4px 9px;cursor:pointer}.empty{color:var(--muted)}.cart-total{display:flex;justify-content:space-between;font-weight:bold;padding:16px 0}
+form{display:grid;gap:10px;margin-top:16px}input,textarea{font:inherit;padding:12px;border:1px solid #ddd;border-radius:8px;width:100%}textarea{min-height:75px}
+footer{background:var(--dark);color:white;padding:28px 5%;text-align:center}footer b{color:var(--yellow)}footer p{color:#ccc;line-height:1.8}
+.notice{font-size:12px;color:var(--muted);line-height:1.7;margin-top:10px}
+@media(max-width:600px){header{padding:17px 5%}.hero{padding:48px 6%}.hero h1{font-size:36px}section{padding:30px 5%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">La tranch <span>23</span></div>
+  <nav><a href="#menu">القائمة</a><a href="#coming">الكاري والكسرة</a><a href="#order">اطلب الآن</a></nav>
+</header>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">PIZZA & STREET FOOD</div>
+    <h1>الطعم الذي يأسر قلوبكم</h1>
+    <p>بيتزا مربعة بنكهات متنوعة، محضّرة لتستمتع بكل قطعة. اختر ما تحب وأرسل طلبك مباشرة عبر واتساب.</p>
+    <a class="btn" href="#menu">اكتشف القائمة</a>
+  </div>
+</div>
+<section id="menu">
+  <div class="section-head"><div><h2>قائمة البيتزا المربعة 🍕</h2><p>اختر البيتزا وأضفها إلى سلة الطلبات.</p></div></div>
+  <div class="filters"><button class="filter active">كل البيتزا</button><button class="filter">بيتزا مربعة</button></div>
+  <div class="grid">
+    <article class="card"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85" alt="بيتزا باللحم"><div class="card-body"><h3>بيتزا لحم</h3><p>بيتزا مربعة باللحم والجبن.</p><div class="card-foot"><span class="price">السعر عند الطلب</span><button class="add" onclick="add('بيتزا لحم')">أضف للسلة</button></div></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=900&q=85" alt="بيتزا تونة"><div class="card-body"><h3>بيتزا تونة</h3><p>بيتزا مربعة بالتونة والجبن.</p><div class="card-foot"><span class="price">السعر عند الطلب</span><button class="add" onclick="add('بيتزا تونة')">أضف للسلة</button></div></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1511689660979-10d2b1aada49?auto=format&fit=crop&w=900&q=85" alt="بيتزا خضر"><div class="card-body"><h3>بيتزا خضر</h3><p>بيتزا مربعة بالخضر المتنوعة.</p><div class="card-foot"><span class="price">السعر عند الطلب</span><button class="add" onclick="add('بيتزا خضر')">أضف للسلة</button></div></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85" alt="بيتزا صلصة بيضاء"><div class="card-body"><h3>بيتزا صلصة بيضاء</h3><p>بيتزا مربعة بصلصة بيضاء كريمية.</p><div class="card-foot"><span class="price">السعر عند الطلب</span><button class="add" onclick="add('بيتزا صلصة بيضاء')">أضف للسلة</button></div></div></article>
+  </div>
+</section>
+<section id="coming">
+  <div class="section-head"><div><h2>قريباً في القائمة</h2><p>سنضيف تفاصيل الأصناف عندما تجهز قائمتك.</p></div></div>
+  <div class="grid">
+    <div class="coming"><strong>🍛 الكاري</strong><p>قسم الكاري — الأصناف والأسعار ستضاف لاحقاً.</p></div>
+    <div class="coming"><strong>🫓 الكسرة المحشية</strong><p>قسم الكسرة المحشية — الأصناف والأسعار ستضاف لاحقاً.</p></div>
+  </div>
+</section>
+<section id="order">
+  <div class="section-head"><div><h2>سلة الطلبات</h2><p>أرسل اختيارك مباشرة إلى واتساب.</p></div></div>
+  <div class="cart">
+    <div id="items" class="empty">السلة فارغة حالياً. أضف البيتزا التي تريدها من القائمة.</div>
+    <div class="cart-total"><span>عدد المنتجات</span><span id="count">0</span></div>
+    <form onsubmit="sendOrder(event)">
+      <input id="customer" placeholder="اسمك" required>
+      <input id="phone" placeholder="رقم هاتفك (اختياري)">
+      <textarea id="address" placeholder="العنوان أو ملاحظة للطلب"></textarea>
+      <button class="btn" type="submit">إرسال الطلب عبر واتساب</button>
+    </form>
+    <div class="notice">الأسعار غير مدرجة بعد؛ يرجى تأكيد السعر والتوصيل مع المتجر عبر واتساب قبل إتمام الطلب.</div>
+  </div>
+</section>
+<footer><div class="logo">La tranch <span>23</span></div><p>Pizza & Street Food<br>للطلب والاستفسار: <b dir="ltr">+213 697 44 31 44</b></p><p>© La tranch 23</p></footer>
+<script>
+const cart={};
+function add(name){cart[name]=(cart[name]||0)+1;render();document.getElementById('order').scrollIntoView({behavior:'smooth',block:'nearest'});}
+function change(name,delta){cart[name]+=delta;if(cart[name]<=0)delete cart[name];render();}
+function render(){
+ const names=Object.keys(cart), box=document.getElementById('items');
+ document.getElementById('count').textContent=names.reduce((s,n)=>s+cart[n],0);
+ if(!names.length){box.className='empty';box.textContent='السلة فارغة حالياً. أضف البيتزا التي تريدها من القائمة.';return;}
+ box.className='';
+ box.innerHTML=names.map(n=>`<div class="cart-row"><strong>${n}</strong><div class="qty"><button type="button" onclick="change('${n}',-1)">−</button><span>${cart[n]}</span><button type="button" onclick="change('${n}',1)">+</button></div></div>`).join('');
+}
+function sendOrder(e){
+ e.preventDefault();const names=Object.keys(cart);if(!names.length){alert('أضف منتجاً إلى السلة أولاً.');return;}
+ const order=names.map(n=>`${n} × ${cart[n]}`).join('\n');
+ const msg=`السلام عليكم، أريد الطلب من La tranch 23:\n${order}\nالاسم: ${document.getElementById('customer').value}\nالهاتف: ${document.getElementById('phone').value||'غير مذكور'}\nالعنوان/ملاحظة: ${document.getElementById('address').value||'لا توجد'}\nالرجاء تأكيد الأسعار والتوصيل.`;
+ window.open('https://wa.me/213697443144?text='+encodeURIComponent(msg),'_blank');
+}
+</script>
+</body></html>
